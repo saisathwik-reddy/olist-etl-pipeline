@@ -1,0 +1,622 @@
+data_set,batch_date,table_name,reason,rejected_rows
+with planted errors,,order_payments,order missing or rejected,100
+with planted errors,2017-01-08,order_items,duplicate key,1
+with planted errors,2017-01-11,order_payments,negative amount,1
+with planted errors,2017-01-17,order_items,missing or invalid amount,1
+with planted errors,2017-01-19,order_items,missing or invalid amount,1
+with planted errors,2017-01-23,order_items,missing or invalid amount,1
+with planted errors,2017-01-27,order_items,missing or invalid amount,1
+with planted errors,2017-01-30,order_items,duplicate key,1
+with planted errors,2017-01-30,order_items,order missing or rejected,1
+with planted errors,2017-01-30,order_payments,order missing or rejected,1
+with planted errors,2017-01-30,orders,delivered before purchased,1
+with planted errors,2017-02-01,order_payments,negative amount,1
+with planted errors,2017-02-10,order_payments,negative amount,1
+with planted errors,2017-02-12,order_items,missing or invalid amount,1
+with planted errors,2017-02-15,order_items,duplicate key,1
+with planted errors,2017-02-21,order_items,missing or invalid amount,2
+with planted errors,2017-02-23,order_payments,negative amount,1
+with planted errors,2017-02-25,order_items,missing or invalid amount,1
+with planted errors,2017-03-01,order_payments,negative amount,1
+with planted errors,2017-03-02,order_items,duplicate key,1
+with planted errors,2017-03-03,order_items,missing or invalid amount,1
+with planted errors,2017-03-03,order_payments,negative amount,1
+with planted errors,2017-03-07,order_items,missing or invalid amount,1
+with planted errors,2017-03-08,order_items,missing or invalid amount,1
+with planted errors,2017-03-13,order_payments,negative amount,1
+with planted errors,2017-03-14,order_payments,negative amount,1
+with planted errors,2017-03-15,order_items,missing or invalid amount,1
+with planted errors,2017-03-16,order_items,duplicate key,1
+with planted errors,2017-03-16,order_items,missing or invalid amount,1
+with planted errors,2017-03-17,order_items,duplicate key,1
+with planted errors,2017-03-18,order_items,missing or invalid amount,1
+with planted errors,2017-03-19,order_items,missing or invalid amount,1
+with planted errors,2017-03-21,order_items,missing or invalid amount,1
+with planted errors,2017-03-26,order_items,duplicate key,1
+with planted errors,2017-03-27,order_payments,negative amount,1
+with planted errors,2017-04-04,order_items,duplicate key,1
+with planted errors,2017-04-06,order_items,missing or invalid amount,1
+with planted errors,2017-04-07,order_items,missing or invalid amount,1
+with planted errors,2017-04-10,order_items,order missing or rejected,1
+with planted errors,2017-04-10,order_payments,order missing or rejected,1
+with planted errors,2017-04-10,orders,delivered before purchased,1
+with planted errors,2017-04-13,order_items,order missing or rejected,1
+with planted errors,2017-04-13,order_payments,order missing or rejected,1
+with planted errors,2017-04-13,orders,delivered before purchased,1
+with planted errors,2017-04-16,order_items,missing or invalid amount,1
+with planted errors,2017-04-22,order_items,missing or invalid amount,1
+with planted errors,2017-04-24,order_items,order missing or rejected,1
+with planted errors,2017-04-24,order_payments,order missing or rejected,1
+with planted errors,2017-04-24,orders,delivered before purchased,1
+with planted errors,2017-04-26,order_items,missing or invalid amount,2
+with planted errors,2017-04-28,order_items,duplicate key,1
+with planted errors,2017-05-01,order_items,missing or invalid amount,1
+with planted errors,2017-05-02,order_items,missing or invalid amount,1
+with planted errors,2017-05-08,order_items,order missing or rejected,1
+with planted errors,2017-05-08,order_payments,order missing or rejected,1
+with planted errors,2017-05-08,orders,delivered before purchased,1
+with planted errors,2017-05-10,order_items,order missing or rejected,1
+with planted errors,2017-05-10,order_payments,order missing or rejected,1
+with planted errors,2017-05-10,orders,delivered before purchased,1
+with planted errors,2017-05-12,order_items,duplicate key,1
+with planted errors,2017-05-15,order_payments,negative amount,1
+with planted errors,2017-05-18,order_items,missing or invalid amount,1
+with planted errors,2017-05-18,order_payments,negative amount,1
+with planted errors,2017-05-20,order_payments,negative amount,1
+with planted errors,2017-05-21,order_items,missing or invalid amount,1
+with planted errors,2017-05-24,order_payments,negative amount,1
+with planted errors,2017-05-25,order_items,missing or invalid amount,1
+with planted errors,2017-05-27,order_items,missing or invalid amount,1
+with planted errors,2017-05-27,order_items,order missing or rejected,1
+with planted errors,2017-05-27,order_payments,order missing or rejected,1
+with planted errors,2017-05-27,orders,delivered before purchased,1
+with planted errors,2017-05-30,order_items,order missing or rejected,1
+with planted errors,2017-05-30,order_payments,order missing or rejected,6
+with planted errors,2017-05-30,orders,delivered before purchased,1
+with planted errors,2017-05-31,order_items,missing or invalid amount,1
+with planted errors,2017-06-01,order_payments,negative amount,1
+with planted errors,2017-06-02,order_items,missing or invalid amount,1
+with planted errors,2017-06-05,order_items,duplicate key,1
+with planted errors,2017-06-05,order_items,missing or invalid amount,2
+with planted errors,2017-06-06,order_items,duplicate key,1
+with planted errors,2017-06-14,order_items,missing or invalid amount,1
+with planted errors,2017-06-15,order_items,duplicate key,1
+with planted errors,2017-06-15,order_items,order missing or rejected,1
+with planted errors,2017-06-15,order_payments,order missing or rejected,1
+with planted errors,2017-06-15,orders,delivered before purchased,1
+with planted errors,2017-06-16,order_items,missing or invalid amount,1
+with planted errors,2017-06-17,order_payments,negative amount,2
+with planted errors,2017-06-20,order_items,missing or invalid amount,1
+with planted errors,2017-06-25,order_items,missing or invalid amount,1
+with planted errors,2017-06-28,order_items,missing or invalid amount,1
+with planted errors,2017-06-28,order_payments,negative amount,1
+with planted errors,2017-07-02,order_items,missing or invalid amount,1
+with planted errors,2017-07-02,order_payments,negative amount,1
+with planted errors,2017-07-05,order_items,duplicate key,1
+with planted errors,2017-07-06,order_payments,negative amount,1
+with planted errors,2017-07-08,order_items,order missing or rejected,1
+with planted errors,2017-07-08,order_payments,order missing or rejected,1
+with planted errors,2017-07-08,orders,delivered before purchased,1
+with planted errors,2017-07-09,order_items,missing or invalid amount,1
+with planted errors,2017-07-10,order_items,order missing or rejected,1
+with planted errors,2017-07-10,order_payments,order missing or rejected,1
+with planted errors,2017-07-10,orders,delivered before purchased,1
+with planted errors,2017-07-11,order_items,order missing or rejected,2
+with planted errors,2017-07-11,order_payments,order missing or rejected,1
+with planted errors,2017-07-11,orders,delivered before purchased,1
+with planted errors,2017-07-14,order_items,missing or invalid amount,1
+with planted errors,2017-07-17,order_items,missing or invalid amount,1
+with planted errors,2017-07-20,order_items,order missing or rejected,2
+with planted errors,2017-07-20,order_payments,order missing or rejected,2
+with planted errors,2017-07-20,orders,delivered before purchased,2
+with planted errors,2017-07-24,order_items,duplicate key,1
+with planted errors,2017-07-25,order_items,duplicate key,1
+with planted errors,2017-07-25,order_items,missing or invalid amount,1
+with planted errors,2017-08-04,order_items,duplicate key,2
+with planted errors,2017-08-04,order_items,missing or invalid amount,1
+with planted errors,2017-08-04,order_payments,negative amount,1
+with planted errors,2017-08-05,order_items,missing or invalid amount,1
+with planted errors,2017-08-06,order_items,order missing or rejected,1
+with planted errors,2017-08-06,order_payments,order missing or rejected,1
+with planted errors,2017-08-06,orders,delivered before purchased,1
+with planted errors,2017-08-07,order_items,duplicate key,1
+with planted errors,2017-08-07,order_items,missing or invalid amount,1
+with planted errors,2017-08-07,order_items,order missing or rejected,1
+with planted errors,2017-08-07,order_payments,order missing or rejected,2
+with planted errors,2017-08-07,orders,delivered before purchased,1
+with planted errors,2017-08-08,order_items,missing or invalid amount,1
+with planted errors,2017-08-08,order_items,order missing or rejected,1
+with planted errors,2017-08-08,order_payments,order missing or rejected,1
+with planted errors,2017-08-08,orders,delivered before purchased,1
+with planted errors,2017-08-09,order_items,missing or invalid amount,1
+with planted errors,2017-08-10,order_items,duplicate key,1
+with planted errors,2017-08-11,order_items,missing or invalid amount,1
+with planted errors,2017-08-13,order_payments,negative amount,2
+with planted errors,2017-08-14,order_items,duplicate key,2
+with planted errors,2017-08-15,order_items,missing or invalid amount,2
+with planted errors,2017-08-17,order_items,missing or invalid amount,2
+with planted errors,2017-08-19,order_items,missing or invalid amount,1
+with planted errors,2017-08-19,order_items,order missing or rejected,1
+with planted errors,2017-08-19,order_payments,order missing or rejected,1
+with planted errors,2017-08-19,orders,delivered before purchased,1
+with planted errors,2017-08-20,order_items,duplicate key,1
+with planted errors,2017-08-21,order_payments,negative amount,1
+with planted errors,2017-08-23,order_payments,negative amount,1
+with planted errors,2017-08-27,order_items,order missing or rejected,2
+with planted errors,2017-08-27,order_payments,order missing or rejected,1
+with planted errors,2017-08-27,orders,delivered before purchased,1
+with planted errors,2017-08-29,order_items,missing or invalid amount,1
+with planted errors,2017-08-29,order_items,order missing or rejected,2
+with planted errors,2017-08-29,order_payments,order missing or rejected,2
+with planted errors,2017-08-29,orders,delivered before purchased,2
+with planted errors,2017-09-02,order_items,missing or invalid amount,2
+with planted errors,2017-09-02,order_payments,negative amount,1
+with planted errors,2017-09-05,order_items,duplicate key,1
+with planted errors,2017-09-06,order_items,duplicate key,1
+with planted errors,2017-09-08,order_items,duplicate key,1
+with planted errors,2017-09-10,order_items,duplicate key,1
+with planted errors,2017-09-11,order_payments,negative amount,1
+with planted errors,2017-09-17,order_items,missing or invalid amount,1
+with planted errors,2017-09-18,order_items,missing or invalid amount,1
+with planted errors,2017-09-18,order_payments,negative amount,1
+with planted errors,2017-09-19,order_items,missing or invalid amount,2
+with planted errors,2017-09-19,order_items,order missing or rejected,1
+with planted errors,2017-09-19,order_payments,order missing or rejected,1
+with planted errors,2017-09-19,orders,delivered before purchased,1
+with planted errors,2017-09-20,order_items,missing or invalid amount,1
+with planted errors,2017-09-20,order_items,order missing or rejected,1
+with planted errors,2017-09-20,order_payments,order missing or rejected,1
+with planted errors,2017-09-20,orders,delivered before purchased,1
+with planted errors,2017-09-21,order_payments,negative amount,1
+with planted errors,2017-09-23,order_items,duplicate key,1
+with planted errors,2017-09-24,order_items,missing or invalid amount,2
+with planted errors,2017-09-25,order_items,order missing or rejected,1
+with planted errors,2017-09-25,order_payments,order missing or rejected,1
+with planted errors,2017-09-25,orders,delivered before purchased,1
+with planted errors,2017-09-26,order_items,missing or invalid amount,2
+with planted errors,2017-09-26,order_payments,negative amount,1
+with planted errors,2017-09-27,order_items,order missing or rejected,1
+with planted errors,2017-09-27,order_payments,negative amount,1
+with planted errors,2017-09-27,order_payments,order missing or rejected,1
+with planted errors,2017-09-27,orders,delivered before purchased,1
+with planted errors,2017-09-28,order_items,missing or invalid amount,2
+with planted errors,2017-09-30,order_items,duplicate key,1
+with planted errors,2017-09-30,order_items,missing or invalid amount,2
+with planted errors,2017-10-04,order_items,duplicate key,1
+with planted errors,2017-10-05,order_items,duplicate key,1
+with planted errors,2017-10-05,order_payments,negative amount,1
+with planted errors,2017-10-06,order_items,duplicate key,1
+with planted errors,2017-10-06,order_items,order missing or rejected,1
+with planted errors,2017-10-06,order_payments,order missing or rejected,1
+with planted errors,2017-10-06,orders,delivered before purchased,1
+with planted errors,2017-10-08,order_items,missing or invalid amount,1
+with planted errors,2017-10-09,order_items,order missing or rejected,1
+with planted errors,2017-10-09,order_payments,order missing or rejected,1
+with planted errors,2017-10-09,orders,delivered before purchased,1
+with planted errors,2017-10-11,order_items,missing or invalid amount,2
+with planted errors,2017-10-13,order_items,duplicate key,1
+with planted errors,2017-10-13,order_items,missing or invalid amount,1
+with planted errors,2017-10-13,order_items,order missing or rejected,2
+with planted errors,2017-10-13,order_payments,order missing or rejected,2
+with planted errors,2017-10-13,orders,delivered before purchased,2
+with planted errors,2017-10-14,order_items,duplicate key,1
+with planted errors,2017-10-16,order_items,missing or invalid amount,1
+with planted errors,2017-10-16,order_items,order missing or rejected,1
+with planted errors,2017-10-16,order_payments,order missing or rejected,1
+with planted errors,2017-10-16,orders,delivered before purchased,1
+with planted errors,2017-10-19,order_items,missing or invalid amount,1
+with planted errors,2017-10-19,order_payments,negative amount,1
+with planted errors,2017-10-20,order_items,missing or invalid amount,1
+with planted errors,2017-10-20,order_items,order missing or rejected,3
+with planted errors,2017-10-20,order_payments,order missing or rejected,1
+with planted errors,2017-10-20,orders,delivered before purchased,1
+with planted errors,2017-10-24,order_items,missing or invalid amount,1
+with planted errors,2017-10-25,order_items,duplicate key,1
+with planted errors,2017-10-27,order_items,missing or invalid amount,1
+with planted errors,2017-10-29,order_items,duplicate key,1
+with planted errors,2017-10-30,order_items,order missing or rejected,1
+with planted errors,2017-10-30,order_payments,order missing or rejected,1
+with planted errors,2017-10-30,orders,delivered before purchased,1
+with planted errors,2017-10-31,order_items,duplicate key,2
+with planted errors,2017-11-01,order_items,order missing or rejected,2
+with planted errors,2017-11-01,order_payments,order missing or rejected,1
+with planted errors,2017-11-01,orders,delivered before purchased,1
+with planted errors,2017-11-03,order_items,duplicate key,1
+with planted errors,2017-11-06,order_payments,negative amount,1
+with planted errors,2017-11-07,order_items,missing or invalid amount,1
+with planted errors,2017-11-10,order_items,duplicate key,1
+with planted errors,2017-11-10,order_items,missing or invalid amount,1
+with planted errors,2017-11-10,order_payments,negative amount,1
+with planted errors,2017-11-11,order_items,duplicate key,1
+with planted errors,2017-11-11,order_items,missing or invalid amount,1
+with planted errors,2017-11-11,order_items,order missing or rejected,1
+with planted errors,2017-11-11,order_payments,negative amount,2
+with planted errors,2017-11-11,order_payments,order missing or rejected,1
+with planted errors,2017-11-11,orders,delivered before purchased,1
+with planted errors,2017-11-13,order_payments,negative amount,1
+with planted errors,2017-11-15,order_items,missing or invalid amount,2
+with planted errors,2017-11-17,order_items,duplicate key,1
+with planted errors,2017-11-17,order_payments,negative amount,1
+with planted errors,2017-11-19,order_payments,negative amount,1
+with planted errors,2017-11-21,order_items,order missing or rejected,1
+with planted errors,2017-11-21,order_payments,order missing or rejected,1
+with planted errors,2017-11-21,orders,delivered before purchased,1
+with planted errors,2017-11-22,order_items,missing or invalid amount,1
+with planted errors,2017-11-22,order_items,order missing or rejected,1
+with planted errors,2017-11-22,order_payments,order missing or rejected,1
+with planted errors,2017-11-22,orders,delivered before purchased,1
+with planted errors,2017-11-23,order_items,order missing or rejected,1
+with planted errors,2017-11-23,order_payments,order missing or rejected,3
+with planted errors,2017-11-23,orders,delivered before purchased,1
+with planted errors,2017-11-24,order_items,duplicate key,1
+with planted errors,2017-11-24,order_items,missing or invalid amount,3
+with planted errors,2017-11-24,order_payments,negative amount,2
+with planted errors,2017-11-25,order_items,duplicate key,1
+with planted errors,2017-11-25,order_items,missing or invalid amount,1
+with planted errors,2017-11-25,order_items,order missing or rejected,1
+with planted errors,2017-11-25,order_payments,order missing or rejected,1
+with planted errors,2017-11-25,orders,delivered before purchased,1
+with planted errors,2017-11-26,order_items,duplicate key,1
+with planted errors,2017-11-26,order_items,missing or invalid amount,1
+with planted errors,2017-11-27,order_items,missing or invalid amount,1
+with planted errors,2017-11-28,order_items,missing or invalid amount,1
+with planted errors,2017-11-28,order_items,order missing or rejected,1
+with planted errors,2017-11-28,order_payments,order missing or rejected,1
+with planted errors,2017-11-28,orders,delivered before purchased,1
+with planted errors,2017-11-29,order_items,duplicate key,1
+with planted errors,2017-11-30,order_items,missing or invalid amount,1
+with planted errors,2017-12-02,order_items,duplicate key,1
+with planted errors,2017-12-02,order_items,missing or invalid amount,1
+with planted errors,2017-12-03,order_items,missing or invalid amount,1
+with planted errors,2017-12-03,order_payments,negative amount,1
+with planted errors,2017-12-04,order_items,order missing or rejected,1
+with planted errors,2017-12-04,order_payments,order missing or rejected,1
+with planted errors,2017-12-04,orders,delivered before purchased,1
+with planted errors,2017-12-05,order_items,order missing or rejected,1
+with planted errors,2017-12-05,order_payments,order missing or rejected,1
+with planted errors,2017-12-05,orders,delivered before purchased,1
+with planted errors,2017-12-06,order_items,missing or invalid amount,1
+with planted errors,2017-12-06,order_items,order missing or rejected,1
+with planted errors,2017-12-06,order_payments,order missing or rejected,1
+with planted errors,2017-12-06,orders,delivered before purchased,1
+with planted errors,2017-12-07,order_items,duplicate key,2
+with planted errors,2017-12-07,order_payments,negative amount,1
+with planted errors,2017-12-09,order_payments,negative amount,1
+with planted errors,2017-12-10,order_items,order missing or rejected,1
+with planted errors,2017-12-10,order_payments,order missing or rejected,1
+with planted errors,2017-12-10,orders,delivered before purchased,1
+with planted errors,2017-12-11,order_items,missing or invalid amount,2
+with planted errors,2017-12-12,order_payments,negative amount,1
+with planted errors,2017-12-13,order_items,missing or invalid amount,1
+with planted errors,2017-12-14,order_payments,negative amount,1
+with planted errors,2017-12-16,order_items,order missing or rejected,1
+with planted errors,2017-12-16,order_payments,order missing or rejected,1
+with planted errors,2017-12-16,orders,delivered before purchased,1
+with planted errors,2017-12-17,order_items,missing or invalid amount,1
+with planted errors,2017-12-17,order_items,order missing or rejected,1
+with planted errors,2017-12-17,order_payments,order missing or rejected,1
+with planted errors,2017-12-17,orders,delivered before purchased,1
+with planted errors,2017-12-20,order_items,missing or invalid amount,1
+with planted errors,2017-12-21,order_items,order missing or rejected,1
+with planted errors,2017-12-21,order_payments,order missing or rejected,1
+with planted errors,2017-12-21,orders,delivered before purchased,1
+with planted errors,2017-12-23,order_items,order missing or rejected,1
+with planted errors,2017-12-23,order_payments,order missing or rejected,1
+with planted errors,2017-12-23,orders,delivered before purchased,1
+with planted errors,2017-12-27,order_items,missing or invalid amount,1
+with planted errors,2017-12-31,order_payments,negative amount,1
+with planted errors,2018-01-01,order_items,duplicate key,1
+with planted errors,2018-01-02,order_items,missing or invalid amount,1
+with planted errors,2018-01-02,order_payments,negative amount,2
+with planted errors,2018-01-03,order_items,order missing or rejected,1
+with planted errors,2018-01-03,order_payments,order missing or rejected,1
+with planted errors,2018-01-03,orders,delivered before purchased,1
+with planted errors,2018-01-04,order_payments,negative amount,1
+with planted errors,2018-01-06,order_items,missing or invalid amount,1
+with planted errors,2018-01-08,order_items,missing or invalid amount,1
+with planted errors,2018-01-09,order_items,order missing or rejected,1
+with planted errors,2018-01-09,order_payments,order missing or rejected,1
+with planted errors,2018-01-09,orders,delivered before purchased,1
+with planted errors,2018-01-11,order_items,duplicate key,1
+with planted errors,2018-01-12,order_items,duplicate key,2
+with planted errors,2018-01-13,order_items,duplicate key,1
+with planted errors,2018-01-13,order_items,missing or invalid amount,1
+with planted errors,2018-01-13,order_items,order missing or rejected,1
+with planted errors,2018-01-13,order_payments,order missing or rejected,1
+with planted errors,2018-01-13,orders,delivered before purchased,1
+with planted errors,2018-01-14,order_items,order missing or rejected,1
+with planted errors,2018-01-14,order_payments,order missing or rejected,1
+with planted errors,2018-01-14,orders,delivered before purchased,1
+with planted errors,2018-01-15,order_items,order missing or rejected,1
+with planted errors,2018-01-15,order_payments,negative amount,2
+with planted errors,2018-01-15,order_payments,order missing or rejected,1
+with planted errors,2018-01-15,orders,delivered before purchased,1
+with planted errors,2018-01-16,order_items,duplicate key,1
+with planted errors,2018-01-16,order_items,missing or invalid amount,1
+with planted errors,2018-01-20,order_items,missing or invalid amount,1
+with planted errors,2018-01-21,order_items,duplicate key,1
+with planted errors,2018-01-22,order_items,missing or invalid amount,4
+with planted errors,2018-01-22,order_items,order missing or rejected,1
+with planted errors,2018-01-22,order_payments,negative amount,1
+with planted errors,2018-01-22,order_payments,order missing or rejected,1
+with planted errors,2018-01-22,orders,delivered before purchased,1
+with planted errors,2018-01-24,order_payments,negative amount,1
+with planted errors,2018-01-25,order_payments,negative amount,1
+with planted errors,2018-01-26,order_items,missing or invalid amount,1
+with planted errors,2018-01-27,order_items,missing or invalid amount,1
+with planted errors,2018-01-30,order_items,duplicate key,1
+with planted errors,2018-01-30,order_items,missing or invalid amount,1
+with planted errors,2018-01-31,order_items,missing or invalid amount,3
+with planted errors,2018-02-01,order_items,duplicate key,2
+with planted errors,2018-02-02,order_items,duplicate key,1
+with planted errors,2018-02-02,order_items,order missing or rejected,1
+with planted errors,2018-02-02,order_payments,order missing or rejected,3
+with planted errors,2018-02-02,orders,delivered before purchased,1
+with planted errors,2018-02-06,order_items,duplicate key,1
+with planted errors,2018-02-06,order_items,missing or invalid amount,1
+with planted errors,2018-02-06,order_payments,negative amount,1
+with planted errors,2018-02-08,order_items,missing or invalid amount,2
+with planted errors,2018-02-08,order_payments,negative amount,2
+with planted errors,2018-02-09,order_items,missing or invalid amount,1
+with planted errors,2018-02-10,order_items,order missing or rejected,1
+with planted errors,2018-02-10,order_payments,order missing or rejected,1
+with planted errors,2018-02-10,orders,delivered before purchased,1
+with planted errors,2018-02-11,order_payments,negative amount,1
+with planted errors,2018-02-14,order_items,missing or invalid amount,2
+with planted errors,2018-02-15,order_items,order missing or rejected,1
+with planted errors,2018-02-15,order_payments,negative amount,1
+with planted errors,2018-02-15,order_payments,order missing or rejected,1
+with planted errors,2018-02-15,orders,delivered before purchased,1
+with planted errors,2018-02-19,order_items,duplicate key,2
+with planted errors,2018-02-19,order_items,missing or invalid amount,1
+with planted errors,2018-02-19,order_items,order missing or rejected,1
+with planted errors,2018-02-19,order_payments,order missing or rejected,1
+with planted errors,2018-02-19,orders,delivered before purchased,1
+with planted errors,2018-02-20,order_items,order missing or rejected,1
+with planted errors,2018-02-20,order_payments,order missing or rejected,1
+with planted errors,2018-02-20,orders,delivered before purchased,1
+with planted errors,2018-02-21,order_items,duplicate key,1
+with planted errors,2018-02-21,order_items,missing or invalid amount,1
+with planted errors,2018-02-22,order_items,order missing or rejected,1
+with planted errors,2018-02-22,order_payments,order missing or rejected,1
+with planted errors,2018-02-22,orders,delivered before purchased,1
+with planted errors,2018-02-23,order_items,duplicate key,1
+with planted errors,2018-02-24,order_items,duplicate key,1
+with planted errors,2018-02-25,order_items,missing or invalid amount,1
+with planted errors,2018-02-27,order_items,missing or invalid amount,1
+with planted errors,2018-02-28,order_items,missing or invalid amount,1
+with planted errors,2018-03-01,order_items,duplicate key,1
+with planted errors,2018-03-01,order_items,missing or invalid amount,1
+with planted errors,2018-03-01,order_payments,negative amount,3
+with planted errors,2018-03-03,order_items,missing or invalid amount,2
+with planted errors,2018-03-04,order_items,missing or invalid amount,1
+with planted errors,2018-03-05,order_items,missing or invalid amount,1
+with planted errors,2018-03-06,order_items,duplicate key,1
+with planted errors,2018-03-07,order_items,duplicate key,1
+with planted errors,2018-03-07,order_items,missing or invalid amount,1
+with planted errors,2018-03-08,order_items,missing or invalid amount,1
+with planted errors,2018-03-10,order_items,order missing or rejected,2
+with planted errors,2018-03-10,order_payments,order missing or rejected,2
+with planted errors,2018-03-10,orders,delivered before purchased,2
+with planted errors,2018-03-12,order_items,duplicate key,1
+with planted errors,2018-03-13,order_items,missing or invalid amount,2
+with planted errors,2018-03-13,order_payments,negative amount,1
+with planted errors,2018-03-14,order_items,duplicate key,1
+with planted errors,2018-03-14,order_items,missing or invalid amount,1
+with planted errors,2018-03-15,order_items,duplicate key,1
+with planted errors,2018-03-15,order_items,missing or invalid amount,1
+with planted errors,2018-03-15,order_items,order missing or rejected,1
+with planted errors,2018-03-15,order_payments,negative amount,1
+with planted errors,2018-03-15,order_payments,order missing or rejected,1
+with planted errors,2018-03-15,orders,delivered before purchased,1
+with planted errors,2018-03-18,order_items,missing or invalid amount,2
+with planted errors,2018-03-18,order_payments,negative amount,1
+with planted errors,2018-03-19,order_payments,negative amount,1
+with planted errors,2018-03-20,order_items,missing or invalid amount,1
+with planted errors,2018-03-21,order_items,order missing or rejected,1
+with planted errors,2018-03-21,order_payments,negative amount,1
+with planted errors,2018-03-21,order_payments,order missing or rejected,1
+with planted errors,2018-03-21,orders,delivered before purchased,1
+with planted errors,2018-03-22,order_items,order missing or rejected,1
+with planted errors,2018-03-22,order_payments,order missing or rejected,1
+with planted errors,2018-03-22,orders,delivered before purchased,1
+with planted errors,2018-03-23,order_items,duplicate key,1
+with planted errors,2018-03-24,order_payments,negative amount,1
+with planted errors,2018-03-25,order_items,duplicate key,1
+with planted errors,2018-03-26,order_items,missing or invalid amount,2
+with planted errors,2018-03-26,order_payments,negative amount,1
+with planted errors,2018-03-28,order_items,duplicate key,1
+with planted errors,2018-03-28,order_items,missing or invalid amount,1
+with planted errors,2018-03-28,order_items,order missing or rejected,1
+with planted errors,2018-03-28,order_payments,order missing or rejected,1
+with planted errors,2018-03-28,orders,delivered before purchased,1
+with planted errors,2018-03-30,order_items,order missing or rejected,6
+with planted errors,2018-03-30,order_payments,order missing or rejected,2
+with planted errors,2018-03-30,orders,delivered before purchased,2
+with planted errors,2018-03-31,order_items,missing or invalid amount,1
+with planted errors,2018-04-01,order_items,order missing or rejected,1
+with planted errors,2018-04-01,order_payments,order missing or rejected,1
+with planted errors,2018-04-01,orders,delivered before purchased,1
+with planted errors,2018-04-02,order_items,missing or invalid amount,1
+with planted errors,2018-04-04,order_items,duplicate key,1
+with planted errors,2018-04-04,order_items,order missing or rejected,1
+with planted errors,2018-04-04,order_payments,order missing or rejected,1
+with planted errors,2018-04-04,orders,delivered before purchased,1
+with planted errors,2018-04-05,order_items,duplicate key,1
+with planted errors,2018-04-07,order_items,missing or invalid amount,1
+with planted errors,2018-04-07,order_items,order missing or rejected,1
+with planted errors,2018-04-07,order_payments,order missing or rejected,1
+with planted errors,2018-04-07,orders,delivered before purchased,1
+with planted errors,2018-04-08,order_items,duplicate key,1
+with planted errors,2018-04-08,order_payments,negative amount,1
+with planted errors,2018-04-09,order_items,missing or invalid amount,1
+with planted errors,2018-04-10,order_items,missing or invalid amount,1
+with planted errors,2018-04-14,order_items,missing or invalid amount,1
+with planted errors,2018-04-15,order_items,duplicate key,1
+with planted errors,2018-04-15,order_items,missing or invalid amount,1
+with planted errors,2018-04-16,order_items,missing or invalid amount,1
+with planted errors,2018-04-17,order_items,missing or invalid amount,1
+with planted errors,2018-04-17,order_items,order missing or rejected,1
+with planted errors,2018-04-17,order_payments,order missing or rejected,1
+with planted errors,2018-04-17,orders,delivered before purchased,1
+with planted errors,2018-04-18,order_items,missing or invalid amount,1
+with planted errors,2018-04-18,order_items,order missing or rejected,4
+with planted errors,2018-04-18,order_payments,order missing or rejected,2
+with planted errors,2018-04-18,orders,delivered before purchased,2
+with planted errors,2018-04-19,order_items,duplicate key,1
+with planted errors,2018-04-20,order_items,missing or invalid amount,1
+with planted errors,2018-04-22,order_items,order missing or rejected,1
+with planted errors,2018-04-22,order_payments,order missing or rejected,1
+with planted errors,2018-04-22,orders,delivered before purchased,1
+with planted errors,2018-04-23,order_items,order missing or rejected,1
+with planted errors,2018-04-23,order_payments,order missing or rejected,1
+with planted errors,2018-04-23,orders,delivered before purchased,1
+with planted errors,2018-04-24,order_items,missing or invalid amount,2
+with planted errors,2018-04-25,order_items,missing or invalid amount,1
+with planted errors,2018-04-27,order_items,missing or invalid amount,1
+with planted errors,2018-04-27,order_payments,negative amount,1
+with planted errors,2018-04-29,order_payments,negative amount,2
+with planted errors,2018-05-01,order_items,missing or invalid amount,1
+with planted errors,2018-05-02,order_items,missing or invalid amount,1
+with planted errors,2018-05-02,order_items,order missing or rejected,1
+with planted errors,2018-05-02,order_payments,order missing or rejected,1
+with planted errors,2018-05-02,orders,delivered before purchased,1
+with planted errors,2018-05-05,order_items,order missing or rejected,2
+with planted errors,2018-05-05,order_payments,order missing or rejected,2
+with planted errors,2018-05-05,orders,delivered before purchased,2
+with planted errors,2018-05-07,order_items,duplicate key,1
+with planted errors,2018-05-07,order_items,missing or invalid amount,1
+with planted errors,2018-05-07,order_payments,negative amount,1
+with planted errors,2018-05-08,order_items,order missing or rejected,1
+with planted errors,2018-05-08,order_payments,negative amount,1
+with planted errors,2018-05-08,order_payments,order missing or rejected,1
+with planted errors,2018-05-08,orders,delivered before purchased,1
+with planted errors,2018-05-09,order_payments,negative amount,1
+with planted errors,2018-05-10,order_items,missing or invalid amount,1
+with planted errors,2018-05-10,order_items,order missing or rejected,1
+with planted errors,2018-05-10,order_payments,order missing or rejected,1
+with planted errors,2018-05-10,orders,delivered before purchased,1
+with planted errors,2018-05-11,order_payments,negative amount,1
+with planted errors,2018-05-13,order_payments,negative amount,1
+with planted errors,2018-05-14,order_items,order missing or rejected,1
+with planted errors,2018-05-14,order_payments,negative amount,1
+with planted errors,2018-05-14,order_payments,order missing or rejected,3
+with planted errors,2018-05-14,orders,delivered before purchased,1
+with planted errors,2018-05-16,order_items,missing or invalid amount,2
+with planted errors,2018-05-16,order_items,order missing or rejected,1
+with planted errors,2018-05-16,order_payments,order missing or rejected,1
+with planted errors,2018-05-16,orders,delivered before purchased,1
+with planted errors,2018-05-17,order_items,missing or invalid amount,1
+with planted errors,2018-05-20,order_items,duplicate key,1
+with planted errors,2018-05-21,order_payments,negative amount,1
+with planted errors,2018-05-24,order_payments,negative amount,1
+with planted errors,2018-05-27,order_items,duplicate key,1
+with planted errors,2018-05-27,order_payments,negative amount,1
+with planted errors,2018-05-30,order_items,duplicate key,1
+with planted errors,2018-06-03,order_items,missing or invalid amount,1
+with planted errors,2018-06-03,order_payments,negative amount,1
+with planted errors,2018-06-05,order_items,duplicate key,1
+with planted errors,2018-06-06,order_payments,negative amount,1
+with planted errors,2018-06-07,order_items,missing or invalid amount,1
+with planted errors,2018-06-08,order_items,missing or invalid amount,1
+with planted errors,2018-06-10,order_payments,negative amount,1
+with planted errors,2018-06-11,order_items,missing or invalid amount,1
+with planted errors,2018-06-11,order_items,order missing or rejected,1
+with planted errors,2018-06-11,order_payments,order missing or rejected,1
+with planted errors,2018-06-11,orders,delivered before purchased,1
+with planted errors,2018-06-13,order_items,missing or invalid amount,1
+with planted errors,2018-06-13,order_payments,negative amount,1
+with planted errors,2018-06-17,order_payments,negative amount,1
+with planted errors,2018-06-19,order_items,missing or invalid amount,1
+with planted errors,2018-06-19,order_payments,negative amount,1
+with planted errors,2018-06-22,order_items,order missing or rejected,1
+with planted errors,2018-06-22,order_payments,order missing or rejected,1
+with planted errors,2018-06-22,orders,delivered before purchased,1
+with planted errors,2018-06-24,order_payments,negative amount,1
+with planted errors,2018-06-25,order_items,duplicate key,1
+with planted errors,2018-06-26,order_items,order missing or rejected,1
+with planted errors,2018-06-26,order_payments,order missing or rejected,1
+with planted errors,2018-06-26,orders,delivered before purchased,1
+with planted errors,2018-06-27,order_items,missing or invalid amount,1
+with planted errors,2018-06-28,order_items,missing or invalid amount,2
+with planted errors,2018-06-30,order_payments,negative amount,1
+with planted errors,2018-07-01,order_items,duplicate key,1
+with planted errors,2018-07-02,order_items,duplicate key,1
+with planted errors,2018-07-03,order_payments,negative amount,1
+with planted errors,2018-07-04,order_items,duplicate key,1
+with planted errors,2018-07-04,order_items,missing or invalid amount,1
+with planted errors,2018-07-05,order_items,duplicate key,1
+with planted errors,2018-07-05,order_items,missing or invalid amount,1
+with planted errors,2018-07-05,order_items,order missing or rejected,1
+with planted errors,2018-07-05,order_payments,order missing or rejected,1
+with planted errors,2018-07-05,orders,delivered before purchased,1
+with planted errors,2018-07-06,order_payments,negative amount,1
+with planted errors,2018-07-08,order_items,duplicate key,1
+with planted errors,2018-07-08,order_items,missing or invalid amount,1
+with planted errors,2018-07-10,order_items,order missing or rejected,1
+with planted errors,2018-07-10,order_payments,order missing or rejected,1
+with planted errors,2018-07-10,orders,delivered before purchased,1
+with planted errors,2018-07-11,order_items,missing or invalid amount,1
+with planted errors,2018-07-13,order_items,missing or invalid amount,1
+with planted errors,2018-07-13,order_payments,negative amount,1
+with planted errors,2018-07-14,order_items,order missing or rejected,1
+with planted errors,2018-07-14,order_payments,order missing or rejected,1
+with planted errors,2018-07-14,orders,delivered before purchased,1
+with planted errors,2018-07-15,order_items,duplicate key,1
+with planted errors,2018-07-15,order_items,missing or invalid amount,1
+with planted errors,2018-07-16,order_items,missing or invalid amount,1
+with planted errors,2018-07-17,order_items,missing or invalid amount,1
+with planted errors,2018-07-18,order_items,missing or invalid amount,1
+with planted errors,2018-07-20,order_items,duplicate key,1
+with planted errors,2018-07-22,order_items,order missing or rejected,4
+with planted errors,2018-07-22,order_payments,negative amount,1
+with planted errors,2018-07-22,order_payments,order missing or rejected,3
+with planted errors,2018-07-22,orders,delivered before purchased,3
+with planted errors,2018-07-23,order_items,order missing or rejected,1
+with planted errors,2018-07-23,order_payments,negative amount,1
+with planted errors,2018-07-23,order_payments,order missing or rejected,1
+with planted errors,2018-07-23,orders,delivered before purchased,1
+with planted errors,2018-07-25,order_items,missing or invalid amount,1
+with planted errors,2018-07-25,order_items,order missing or rejected,1
+with planted errors,2018-07-25,order_payments,order missing or rejected,1
+with planted errors,2018-07-25,orders,delivered before purchased,1
+with planted errors,2018-07-27,order_payments,negative amount,1
+with planted errors,2018-07-29,order_items,duplicate key,1
+with planted errors,2018-07-29,order_items,missing or invalid amount,1
+with planted errors,2018-07-30,order_items,missing or invalid amount,1
+with planted errors,2018-07-30,order_items,order missing or rejected,2
+with planted errors,2018-07-30,order_payments,order missing or rejected,1
+with planted errors,2018-07-30,orders,delivered before purchased,1
+with planted errors,2018-07-31,order_items,duplicate key,1
+with planted errors,2018-07-31,order_payments,negative amount,2
+with planted errors,2018-08-01,order_items,missing or invalid amount,1
+with planted errors,2018-08-02,order_items,duplicate key,1
+with planted errors,2018-08-03,order_items,missing or invalid amount,1
+with planted errors,2018-08-04,order_payments,negative amount,1
+with planted errors,2018-08-06,order_items,missing or invalid amount,1
+with planted errors,2018-08-07,order_items,duplicate key,2
+with planted errors,2018-08-09,order_items,order missing or rejected,1
+with planted errors,2018-08-09,order_payments,order missing or rejected,1
+with planted errors,2018-08-09,orders,delivered before purchased,1
+with planted errors,2018-08-14,order_items,duplicate key,1
+with planted errors,2018-08-14,order_items,missing or invalid amount,1
+with planted errors,2018-08-14,order_items,order missing or rejected,1
+with planted errors,2018-08-14,order_payments,order missing or rejected,1
+with planted errors,2018-08-14,orders,delivered before purchased,1
+with planted errors,2018-08-15,order_items,missing or invalid amount,1
+with planted errors,2018-08-16,order_items,missing or invalid amount,2
+with planted errors,2018-08-17,order_items,missing or invalid amount,1
+with planted errors,2018-08-19,order_items,order missing or rejected,2
+with planted errors,2018-08-19,order_payments,order missing or rejected,2
+with planted errors,2018-08-19,orders,delivered before purchased,2
+with planted errors,2018-08-20,order_items,order missing or rejected,1
+with planted errors,2018-08-20,order_payments,order missing or rejected,1
+with planted errors,2018-08-20,orders,delivered before purchased,1
+with planted errors,2018-08-22,order_items,duplicate key,1
+with planted errors,2018-08-22,order_items,missing or invalid amount,1
+with planted errors,2018-08-23,order_items,missing or invalid amount,1
+with planted errors,2018-08-24,order_items,missing or invalid amount,1
+with planted errors,2018-08-24,order_items,order missing or rejected,1
+with planted errors,2018-08-24,order_payments,order missing or rejected,1
+with planted errors,2018-08-24,orders,delivered before purchased,1
+with planted errors,2018-08-29,order_items,missing or invalid amount,1

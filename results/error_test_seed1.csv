@@ -1,0 +1,11 @@
+error,visible_in_row,planted,rejected,warned,missed
+missing_price,True,100,100,0,0
+negative_payment,True,100,100,0,0
+decimal_comma,True,100,100,0,0
+delivered_too_early,True,100,100,0,0
+payment_without_order,True,100,100,0,0
+same_row_twice,True,100,100,0,0
+price_100_times_too_high,False,100,0,99,1
+payment_digits_swapped,False,100,0,100,0
+delivery_one_month_late,False,100,0,0,100
+wrong_product,False,100,0,0,100
